@@ -1,0 +1,50 @@
+# ====================================================================
+# Node.js / Express Backend & Next.js Frontend Monorepo .gitignore
+# ====================================================================
+
+# 1. Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# 2. Entornos y secretos (¡CRÍTICO NO SUBIR ESTO AL REPOSITORIO!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 3. Logs de errores y debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# 4. Next.js (Frontend build output)
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# 5. Archivos del Sistema Operativo
+.DS_Store
+*.pem
+.Spotlight-V100
+.Trashes
+
+# 6. Caché y directorios temporales
+.npm
+.eslintcache
+.stylelintcache
+.tsbuildinfo
+
+# 7. IDE / Editores de Código
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 8. Base de datos local (Por si usas SQLite o dumps locales)
+*.sqlite
+*.db
+dump.sql
